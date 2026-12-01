@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "nitro-cloudflare-dev": "^0.2.2",
-    "nitropack": "^2.13.6",
+    "nitropack": "^2.14.0",
     "sharp": "^0.35.5",
     "wrangler": "^4.160.1"
   },
